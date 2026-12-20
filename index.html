@@ -18,7 +18,7 @@
   --bd:#e4e4e7;
   --pri:#18181b;
   --prif:#fafafa;
-  --brand:#e06540;
+  --brand:#e16541;
   --brandf:#fff;
   --ring:#e06540;
   --ok:#15803d;
@@ -119,7 +119,10 @@ textarea.input{height:auto;padding:10px 12px;resize:vertical}
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:var(--h);padding:0 16px;border-radius:10px;border:1px solid var(--bd);background:var(--card);font-weight:600;font-size:14px;text-decoration:none;color:var(--fg);width:100%}
 .btn.pri{background:var(--pri);color:var(--prif);border-color:var(--pri)}
-.btn.brand{background:var(--brand);color:var(--brandf);border-color:var(--brand)}
+.btn.brand,.dock .go{background:var(--brand);color:#fff;border:1.5px solid #c4532f;border-radius:12px;font-weight:500;letter-spacing:.005em;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.10),inset 0 -2px 0 rgba(0,0,0,.12),0 8px 22px rgba(225,101,65,.24);transition:transform .1s ease,filter .1s ease}
+.btn.brand{height:48px;font-size:16px;gap:9px}
+.btn.brand:active,.dock .go:active{transform:translateY(1px);filter:brightness(.95)}
 .btn.ghost{border-color:transparent;background:transparent;color:var(--mfg)}
 .btn.bad{color:var(--bad)}
 .btn[disabled]{opacity:.45}
@@ -183,7 +186,7 @@ textarea.input{height:auto;padding:10px 12px;resize:vertical}
 .dock .tot{flex:1;min-width:0;line-height:1.25;padding-left:2px}
 .dock .tot small{display:block;font-size:12px;opacity:.75;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dock .tot b{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.dock .go{height:42px;padding:0 14px 0 16px;border-radius:14px;border:0;font-size:14px;background:var(--brand);color:var(--brandf);font-weight:700;display:inline-flex;gap:8px;align-items:center;white-space:nowrap}
+.dock .go{height:46px;padding:0 16px 0 18px;font-size:15px;display:inline-flex;gap:8px;align-items:center;white-space:nowrap}
 /* drawer with bg blur */
 .lock,.lock body{overflow:hidden}
 .bar{transition:transform .25s ease}
@@ -325,7 +328,7 @@ $('#bTheme').onclick=()=>{
 
 /* ---------- data ---------- */
 const OLD_TERMS=['Guarantee claim ke liye yeh bill saath laayein.','Guarantee company ki sharton ke anusaar hogi.','Katne, jalne ya galat istemal par guarantee nahi.'];
-const TERMS=['Koi bhi article ka refund ya return nhi honga.','Size issue raha toh only exchange honga.','Katne, jalne ya use krarne ke baad exchange nhi honga.'];
+const TERMS=['Koi bhi article ka refund ya return nhi honga.','Size issue raha toh only exchange honga.','Katne, jalne ya use kr baad exchange nhi honga.'];
 const cfg=Object.assign({shop:'The Shoe Junction',addr:'',sphone:'',gstin:'',upi:'dilipwankhede@ptyes',upiName:'Dilip Sachin Wankhede',terms:TERMS,hours:'10:30 AM to 9:00 PM',bno:1},ls.get('cfg2',{}));
 if(JSON.stringify(cfg.terms)===JSON.stringify(OLD_TERMS))cfg.terms=TERMS;
 const saveCfg=()=>ls.set('cfg2',cfg);
