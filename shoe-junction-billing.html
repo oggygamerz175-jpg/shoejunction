@@ -325,7 +325,7 @@ $('#bTheme').onclick=()=>{
 
 /* ---------- data ---------- */
 const OLD_TERMS=['Guarantee claim ke liye yeh bill saath laayein.','Guarantee company ki sharton ke anusaar hogi.','Katne, jalne ya galat istemal par guarantee nahi.'];
-const TERMS=['Koi bhi article ka refund ya return nhi honga.','Size issue raha toh only exchange honga.','Katne, jalne ya use kr baad exchange nhi honga.'];
+const TERMS=['Koi bhi article ka refund ya return nhi honga.','Size issue raha toh only exchange honga.','Katne, jalne ya use krarne ke baad exchange nhi honga.'];
 const cfg=Object.assign({shop:'The Shoe Junction',addr:'',sphone:'',gstin:'',upi:'dilipwankhede@ptyes',upiName:'Dilip Sachin Wankhede',terms:TERMS,hours:'10:30 AM to 9:00 PM',bno:1},ls.get('cfg2',{}));
 if(JSON.stringify(cfg.terms)===JSON.stringify(OLD_TERMS))cfg.terms=TERMS;
 const saveCfg=()=>ls.set('cfg2',cfg);
